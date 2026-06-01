@@ -1,0 +1,75 @@
+[
+  {
+    "id": "Q1",
+    "description": "P(traffic_level | weather=bad, hour=evening)",
+    "evidence": {
+      "weather_binary": "1",
+      "hour_bin": "evening"
+    },
+    "result": {
+      "free_flow": 0.1099290780141844,
+      "light": 0.3475177304964539,
+      "moderate": 0.5425531914893617
+    },
+    "success": true
+  },
+  {
+    "id": "Q2",
+    "description": "P(traffic_level | event=1, hour=afternoon)",
+    "evidence": {
+      "has_event": "1",
+      "hour_bin": "afternoon"
+    },
+    "result": {
+      "free_flow": 0.10037513777228813,
+      "light": 0.3458100557746981,
+      "moderate": 0.5538148064530138
+    },
+    "success": true
+  },
+  {
+    "id": "Q3",
+    "description": "P(ride_status | traffic=moderate, surge=high)",
+    "evidence": {
+      "traffic_level": "moderate",
+      "surge_bin": "high"
+    },
+    "result": {
+      "cancelled_by_driver": 0.03630836441669474,
+      "cancelled_by_rider": 0.054398228552756465,
+      "completed": 0.635829660725101,
+      "delayed": 0.2484453208377515,
+      "no_driver_available": 0.02501842546769622
+    },
+    "success": true
+  },
+  {
+    "id": "Q4",
+    "description": "P(surge_bin | weather=bad, event=1, hour=evening)",
+    "evidence": {
+      "weather_binary": "1",
+      "has_event": "1",
+      "hour_bin": "evening"
+    },
+    "result": {
+      "high": 0.9832261972155039,
+      "low": 0.0,
+      "medium": 0.01677380278449621
+    },
+    "success": true
+  },
+  {
+    "id": "Q5",
+    "description": "P(duration_bin | traffic=moderate, hour=morning)",
+    "evidence": {
+      "traffic_level": "moderate",
+      "hour_bin": "morning"
+    },
+    "result": {
+      "long": 0.16441504001267557,
+      "medium": 0.256878018017211,
+      "short": 0.5787069419701135
+    },
+    "success": true
+  }
+]

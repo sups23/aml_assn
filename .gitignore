@@ -1,0 +1,42 @@
+# Ignore all Markdown files (planning, assignment, assessment docs)
+*.md
+
+# Ignore LaTeX report folder entirely
+latex/
+
+# Ignore macOS files
+.DS_Store
+
+# Ignore Python virtual environments
+.venv/
+.venv*/
+
+# Ignore pip installer
+get-pip.py
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ignore LaTeX build artifacts (if any leak out)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

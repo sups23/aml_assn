@@ -1,0 +1,36 @@
+{
+  "edges": [
+    [
+      "weather_binary",
+      "traffic_level"
+    ],
+    [
+      "has_event",
+      "surge_bin"
+    ],
+    [
+      "surge_bin",
+      "ride_type"
+    ],
+    [
+      "surge_bin",
+      "weather_binary"
+    ],
+    [
+      "surge_bin",
+      "hour_bin"
+    ],
+    [
+      "hour_bin",
+      "traffic_level"
+    ],
+    [
+      "ride_status",
+      "duration_bin"
+    ],
+    [
+      "ride_status",
+      "has_event"
+    ]
+  ]
+}

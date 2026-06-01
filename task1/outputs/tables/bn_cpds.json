@@ -1,0 +1,325 @@
+{
+  "weather_binary": {
+    "variable": "weather_binary",
+    "variables": [
+      "weather_binary",
+      "surge_bin"
+    ],
+    "values": [
+      [
+        0.2995319812792512,
+        0.75,
+        0.6043256997455471
+      ],
+      [
+        0.7004680187207488,
+        0.25,
+        0.39567430025445294
+      ]
+    ],
+    "state_names": {
+      "weather_binary": [
+        "0",
+        "1"
+      ],
+      "surge_bin": [
+        "high",
+        "low",
+        "medium"
+      ]
+    }
+  },
+  "traffic_level": {
+    "variable": "traffic_level",
+    "variables": [
+      "traffic_level",
+      "hour_bin",
+      "weather_binary"
+    ],
+    "values": [
+      [
+        [
+          0.14487632508833923,
+          0.08
+        ],
+        [
+          0.24583333333333332,
+          0.1099290780141844
+        ],
+        [
+          0.19207317073170732,
+          0.09480812641083522
+        ],
+        [
+          0.78125,
+          0.5671641791044776
+        ]
+      ],
+      [
+        [
+          0.38162544169611307,
+          0.32941176470588235
+        ],
+        [
+          0.35833333333333334,
+          0.3475177304964539
+        ],
+        [
+          0.4298780487804878,
+          0.30248306997742663
+        ],
+        [
+          0.1875,
+          0.1791044776119403
+        ]
+      ],
+      [
+        [
+          0.4734982332155477,
+          0.5905882352941176
+        ],
+        [
+          0.3958333333333333,
+          0.5425531914893617
+        ],
+        [
+          0.3780487804878049,
+          0.6027088036117382
+        ],
+        [
+          0.03125,
+          0.2537313432835821
+        ]
+      ]
+    ],
+    "state_names": {
+      "traffic_level": [
+        "free_flow",
+        "light",
+        "moderate"
+      ],
+      "hour_bin": [
+        "afternoon",
+        "evening",
+        "morning",
+        "night"
+      ],
+      "weather_binary": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "has_event": {
+    "variable": "has_event",
+    "variables": [
+      "has_event",
+      "ride_status"
+    ],
+    "values": [
+      [
+        0.6060606060606061,
+        0.7169811320754716,
+        0.8395245170876672,
+        0.8635514018691589,
+        0.6595744680851063
+      ],
+      [
+        0.3939393939393939,
+        0.2830188679245283,
+        0.16047548291233285,
+        0.13644859813084112,
+        0.3404255319148936
+      ]
+    ],
+    "state_names": {
+      "has_event": [
+        "0",
+        "1"
+      ],
+      "ride_status": [
+        "cancelled_by_driver",
+        "cancelled_by_rider",
+        "completed",
+        "delayed",
+        "no_driver_available"
+      ]
+    }
+  },
+  "surge_bin": {
+    "variable": "surge_bin",
+    "variables": [
+      "surge_bin",
+      "has_event"
+    ],
+    "values": [
+      [
+        0.5370902817711328,
+        0.96398891966759
+      ],
+      [
+        0.018401380103507763,
+        0.0
+      ],
+      [
+        0.4445083381253594,
+        0.036011080332409975
+      ]
+    ],
+    "state_names": {
+      "surge_bin": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "has_event": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "ride_type": {
+    "variable": "ride_type",
+    "variables": [
+      "ride_type",
+      "surge_bin"
+    ],
+    "values": [
+      [
+        0.5187207488299532,
+        0.96875,
+        0.8231552162849872
+      ],
+      [
+        0.3486739469578783,
+        0.03125,
+        0.15903307888040713
+      ],
+      [
+        0.13260530421216848,
+        0.0,
+        0.017811704834605598
+      ]
+    ],
+    "state_names": {
+      "ride_type": [
+        "bike_scooter",
+        "car",
+        "premium"
+      ],
+      "surge_bin": [
+        "high",
+        "low",
+        "medium"
+      ]
+    }
+  },
+  "hour_bin": {
+    "variable": "hour_bin",
+    "variables": [
+      "hour_bin",
+      "surge_bin"
+    ],
+    "values": [
+      [
+        0.297191887675507,
+        0.4375,
+        0.3982188295165394
+      ],
+      [
+        0.2706708268330733,
+        0.09375,
+        0.21882951653944022
+      ],
+      [
+        0.4040561622464899,
+        0.1875,
+        0.3142493638676845
+      ],
+      [
+        0.028081123244929798,
+        0.28125,
+        0.06870229007633588
+      ]
+    ],
+    "state_names": {
+      "hour_bin": [
+        "afternoon",
+        "evening",
+        "morning",
+        "night"
+      ],
+      "surge_bin": [
+        "high",
+        "low",
+        "medium"
+      ]
+    }
+  },
+  "ride_status": {
+    "variable": "ride_status",
+    "variables": [
+      "ride_status"
+    ],
+    "values": [
+      0.03142857142857143,
+      0.05047619047619047,
+      0.6409523809523809,
+      0.25476190476190474,
+      0.02238095238095238
+    ],
+    "state_names": {
+      "ride_status": [
+        "cancelled_by_driver",
+        "cancelled_by_rider",
+        "completed",
+        "delayed",
+        "no_driver_available"
+      ]
+    }
+  },
+  "duration_bin": {
+    "variable": "duration_bin",
+    "variables": [
+      "duration_bin",
+      "ride_status"
+    ],
+    "values": [
+      [
+        0.0,
+        0.0,
+        0.24219910846953938,
+        0.037383177570093455,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.300148588410104,
+        0.2560747663551402,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.4576523031203566,
+        0.7065420560747664,
+        1.0
+      ]
+    ],
+    "state_names": {
+      "duration_bin": [
+        "long",
+        "medium",
+        "short"
+      ],
+      "ride_status": [
+        "cancelled_by_driver",
+        "cancelled_by_rider",
+        "completed",
+        "delayed",
+        "no_driver_available"
+      ]
+    }
+  }
+}

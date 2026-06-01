@@ -1,0 +1,20 @@
+{
+  "features": [
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "is_weekend",
+    "is_peak_hour",
+    "trip_distance_km",
+    "trip_vector_x",
+    "trip_vector_y",
+    "estimated_wait_time_minutes",
+    "surge_log",
+    "wait_time_log",
+    "ride_type_encoded",
+    "weather_binary",
+    "has_event"
+  ],
+  "target": "actual_duration_minutes"
+}

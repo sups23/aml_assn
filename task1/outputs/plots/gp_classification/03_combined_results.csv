@@ -1,0 +1,8 @@
+Model,Type,Accuracy,F1-macro,F1-free_flow,F1-light,F1-moderate,ROC-AUC
+RBF,GP,0.6,0.5253,0.4706,0.3721,0.7333,0.7265
+Matern(nu=1.5),GP,0.5867,0.5097,0.4706,0.3333,0.7253,0.7288
+Matern(nu=2.5),GP,0.5867,0.5097,0.4706,0.3333,0.7253,0.7255
+RationalQuadratic,GP,0.6,0.5253,0.4706,0.3721,0.7333,0.7265
+LogisticReg,Baseline,0.5467,0.4919,0.4,0.3922,0.6835,0.7215
+SVC(RBF),Baseline,0.6267,0.5471,0.5,0.3721,0.7692,0.6983
+RandomForest,Baseline,0.5733,0.4936,0.3333,0.4314,0.716,0.7625
